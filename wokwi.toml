@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = "build/towa_pet.ino.bin"
+elf = "build/towa_pet.ino.elf"

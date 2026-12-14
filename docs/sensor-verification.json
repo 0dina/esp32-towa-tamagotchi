@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-07",
+  "firmware": "v1.2",
+  "sensor_replaced": true,
+  "wiring": "AO -> GPIO34, VCC -> 3V3, GND common",
+  "thresholds": {
+    "bright_raw": 1489,
+    "dark_raw": 1986
+  },
+  "observed_bright_raw_range": [
+    756,
+    972
+  ],
+  "observed_dark_raw_range": [
+    2025,
+    2739
+  ],
+  "states_observed": [
+    "CLEAN",
+    "FEED",
+    "HI!",
+    "PLAY",
+    "SLEEP",
+    "TOWA",
+    "ZZZ..."
+  ],
+  "light_events": [
+    "2026-12-07T07:54:44.1056547+00:00 LIGHT BRIGHT raw=802",
+    "2026-12-07T07:54:56.0924461+00:00 LIGHT DARK raw=2737",
+    "2026-12-07T07:54:59.2743418+00:00 LIGHT BRIGHT raw=823"
+  ],
+  "automatic_light_enabled": true,
+  "user_confirmed_sleep_wake_works": true,
+  "functional_test_passed": true,
+  "thresholds_changed": false,
+  "lux_calibrated": false
+}

@@ -1,0 +1,36 @@
+{
+  "verification_date": "2026-12-14",
+  "result": "PASS",
+  "board": "esp32:esp32:esp32",
+  "arduino_cli": "1.6.0",
+  "esp32_core": "3.3.12",
+  "libraries": [
+    {
+      "name": "Adafruit BusIO",
+      "version": "1.17.4"
+    },
+    {
+      "name": "Adafruit GFX Library",
+      "version": "2.0.0"
+    },
+    {
+      "name": "Adafruit SSD1306",
+      "version": "2.5.18"
+    }
+  ],
+  "program_storage_bytes": 339928,
+  "global_ram_bytes": 23932,
+  "source_sha256": {
+    "towa_pet/pet_app.cpp": "7574891cd09a8e82f3583cb18444e4dc72f319e2957d535ff23bd75d10bdc5bd",
+    "towa_pet/pet_app.h": "2b8dfd3ce31dfcae026616a3c3692152ed8013134075b4a57ea32f5418a2b0f1",
+    "towa_pet/pet_logic.h": "597d1fae1a88ac4d180a58cb5de0640aaa605db734e27bd56fe29995418ecf56",
+    "towa_pet/pet_tests.h": "b9579db87d9c65dbe85b897decd0a9519f3b0536a2b4845d39e3dfed46066d5a",
+    "towa_pet/towa_animation.h": "b1b0e8e9662e918c705152ec9a7dbb216c5ae51db28dffa857f2aeccd20795dc",
+    "towa_pet/towa_expressions.h": "0f65035418143a5e17dd4611f98d6a2e106271869402341b7d85c712686682a1",
+    "towa_pet/towa_pet.ino": "24ae0bb1aef9e765b1854eff6be6022516591e200919ae9e8596685416dd959a"
+  },
+  "application_binary_sha256": "285b2929451bc47f42402d955423b75c4164d48c6e70e8d7989fb35f12160f08",
+  "validation_scope": "Compilation of submission sources with the pinned, locally installed ESP32 toolchain. No new hardware upload during submission preparation. See VALIDATION.md for earlier physical tests.",
+  "build_script": "tools/esp32.ps1 -Action Build",
+  "local_config_override_used": true
+}
